@@ -1,0 +1,15 @@
+package in.bank.notification;
+
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cloud.netflix.eureka.EnableEurekaClient;
+import org.springframework.boot.SpringApplication;
+
+@SpringBootApplication
+@EnableEurekaClient
+public class NotificationMicroserviceApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(NotificationMicroserviceApplication.class, args);
+	}
+
+}

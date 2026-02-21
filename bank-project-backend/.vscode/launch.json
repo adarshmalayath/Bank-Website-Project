@@ -1,0 +1,77 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch TransactionMicroservicesApplication",
+            "request": "launch",
+            "mainClass": "in.csb.TransactionMicroservicesApplication",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "Launch NotificationMicroserviceApplication",
+            "request": "launch",
+            "mainClass": "in.bank.notification.NotificationMicroserviceApplication",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "Launch UserMicroserviceApplication",
+            "request": "launch",
+            "mainClass": "in.csb.UserMicroserviceApplication",
+            "projectName": "Notification-Microservice"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-UserMicroserviceApplication<user-microservice>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "in.csb.UserMicroserviceApplication",
+            "projectName": "user-microservice",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-DiscoveryServerApplication<discovery-server>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "in.csb.DiscoveryServerApplication",
+            "projectName": "discovery-server",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env",
+            "vmArgs": " -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=58786 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dspring.jmx.enabled=true -Djava.rmi.server.hostname=localhost -Dspring.application.admin.enabled=true -Dspring.boot.project.name=discovery-server"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-ApiGateWayMain<api-gateway>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "in.stackroute.apigateway.ApiGateWayMain",
+            "projectName": "api-gateway",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env",
+            "vmArgs": " -Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.port=58798 -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dspring.jmx.enabled=true -Djava.rmi.server.hostname=localhost -Dspring.application.admin.enabled=true -Dspring.boot.project.name=api-gateway"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-NotificationMicroserviceApplication<Notification-Microservice>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "in.bank.notification.NotificationMicroserviceApplication",
+            "projectName": "Notification-Microservice",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-TransactionMicroservicesApplication<transaction-microservices>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "in.csb.TransactionMicroservicesApplication",
+            "projectName": "transaction-microservices",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

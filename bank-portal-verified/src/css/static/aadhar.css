@@ -1,0 +1,21 @@
+.enroll table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+  border: none;
+}
+
+.enroll table td,
+th {
+  border: 1px solid #bab5b5;
+  text-align: left;
+  padding: 8px;
+}
+
+.enroll table tr:nth-child(even) {
+  background-color: #dddddd;
+}
+
+.title {
+  margin-top: 6rem;
+}

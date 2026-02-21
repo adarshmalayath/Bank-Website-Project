@@ -1,0 +1,41 @@
+.img{
+    height: 14rem;
+    width: 45px;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+}
+
+.section-aboutus{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.main-heading {
+    font-size: 25px;
+}
+.underline{
+    height: 04px;
+    width: 4rem;
+    background-color: #fc6c2f;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.bg-c-light {
+    background-color: #f2f2f2;
+}
+.footer a{
+    color: #fff;
+    text-decoration: none !important;
+}
+.footer a:hover{
+  color: gray;
+}
+.para{
+    font-size: 14px;
+    color: #262626;
+    text-align: justify;
+    margin-top: 8px;
+}
+.underline {
+    color: #000;
+    border: 2px solid #16d5ff;
+}

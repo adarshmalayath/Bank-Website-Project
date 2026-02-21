@@ -1,0 +1,28 @@
+.state {
+  border: 2px solid #000;
+  color: #000;
+}
+.header {
+  width: 100%;
+}
+
+.dash {
+  color:#000;
+  border-width: 1.5px;
+  border-style: dashed;
+}
+
+.header-border {
+  border-color: #000;
+  border-bottom-style: dashed;
+  border-top-style: dashed;
+  border-left-style: none;
+  border-right-style: none;
+  border-width: 1.7px;
+}
+.stlogo {
+  width: 50px;
+}
+.heading {
+  padding-left: 270px;
+}

@@ -1,0 +1,185 @@
+import React from "react";
+import { Carousel } from 'react-bootstrap';
+import pdflogo from '../../img/pdf.png'
+import '../../css/loan.css'
+
+const HomeLoan = () => {
+
+    return (
+        <>
+
+            {/* Hero Unit */}
+
+            <div className="container-fluid hero-header bg-light">
+
+                <Carousel variant="dark" fade>
+                    <Carousel.Item>
+                        <img
+                            className="d-block w-100"
+                            src="https://www.kotak.com/content/dam/Kotak/herosliderbanner/loans/home-loan/Home%20Loan%20Eligibility%20Calculator%20by%20Kotak%20Bank.jpg"
+                            alt="First slide"
+                        />
+                        {/* <Carousel.Caption>
+                            <h1 className="carousal-title">Home Loan</h1>
+                        </Carousel.Caption> */}
+                    </Carousel.Item>
+                    <Carousel.Item>
+                        <img
+                            className="d-block w-100"
+                            src="https://www.kotak.com/content/dam/Kotak/article-images/hero-banners/already-have-a-home-loan-know-how-to-acquire-more-fund-d.jpg"
+                            alt="Second slide"
+                        />
+
+                        {/* <Carousel.Caption>
+                            <h1 className="carousal-title">Home Loan</h1>
+                        </Carousel.Caption> */}
+                    </Carousel.Item>
+                </Carousel>
+            </div>
+
+            {/* Main Content */}
+            <section className="container-fluid col-lg-10">
+                <div className="">
+                    <p className="title">Housing Loan</p>
+                </div>
+                <hr />
+                <div className="d-flex">
+
+                    <div className="region region-content">
+
+                        <p>
+                            A home to call your own. That's one of the biggest and most significant things in everyone's life.
+                            Choose the right home, opt for the housing loan that suits you best and you are settled for life !
+                        </p>
+
+                        <p className="sub-title">Bank Home Loans - Interest Rates slashed</p>
+                        <p>Home Loans now at 9.69%* p.a. for loans upto Rs 75 lakhs and 9.94%* p.a. for loans above Rs 75 lakhs.</p>
+                        <p>(*Interest rates are subject to change Floating interest rate linked to RLLR)</p>
+                        <p>Affordable home loans from Bank with attractive features like:</p>
+
+                        <p>
+                            <ul className="common-ul">
+                                <li>Quick processing.</li>
+                                <li>Simple documentation.</li>
+                                <li>Zero prepayment penalty.</li>
+                                <li>Loans for both residents & NRIs.</li>
+                                <li>More benefits with PMAY (Pradhan Mantri Awas Yojana)</li>
+                            </ul>
+                        </p>
+
+                        <p className="sub-title">Other Home Loan Products</p>
+                        <p>
+                            <ul className="common-ul">
+                                <li>Bank Loan - For purchase of land and further construction within three years.</li>
+                            </ul>
+                        </p>
+
+                        <p className="sub-title">Requirements</p>
+                        <p>
+                            For the information regarding the documents and other requirements for the loan application
+                        </p>
+                        <p><img src={pdflogo} width="20px" /><a href="#" className="p-2">click here</a></p>
+                    </div>
+
+
+                    <div className="formbold-form-wrapper p-4">
+                        <form>
+                            <div className="row">
+                                <div className="formbold-mb-5">   
+                                    <input
+                                        type="text"
+                                        name="name"
+                                        id="name"
+                                        placeholder="Enter Full Name"
+                                        className="formbold-form-input"
+                                        required
+                                    />
+                                </div>
+                            </div>
+
+                            <div className="formbold-mb-5">
+                                <input
+                                    type="text"
+                                    name="phone"
+                                    id="phone"
+                                    placeholder="Enter phone number"
+                                    className="formbold-form-input"
+                                    required
+                                />
+                            </div>
+                            <div class="formbold-mb-5">
+                          
+                                <input
+                                    type="email"
+                                    name="email"
+                                    id="email"
+                                    placeholder="Enter your email"
+                                    className="formbold-form-input"
+                                    required
+                                />
+                            </div>
+                            <div class="formbold-mb-5">
+                          
+                          <input
+                              type="text"
+                              name="prop"
+                              id="prop"
+                              placeholder="Enter Property Type"
+                              className="formbold-form-input"
+                              required
+                          />
+                      </div>
+                      <div class="formbold-mb-5">
+                          
+                          <input
+                              type="text"
+                              name="loc"
+                              id="loc"
+                              placeholder="Enter Location"
+                              className="formbold-form-input"
+                              required
+                          />
+                      </div>
+                            <div className="row">
+                                <div className="col-lg-6">
+                                    <div className="formbold-mb-5">
+                                        <label for="customer" class="formbold-form-label"> Existing Customer </label>
+                                        <div className="radioIp row mt-3">
+                                                <div className="col-lg-4">
+                                                    <div className="form-check">
+                                                        <input type="radio" className="form-check-input item" id="radio1" name="optradio" value="option1" checked /> Yes
+                                                        <label className="form-check-label" htmlFor="radio1"></label>
+                                                    </div>
+                                                </div>
+                                                <div className="col-lg-4">
+                                                    <div className="form-check">
+                                                        <input type="radio" className="form-check-input item" id="radio2" name="optradio" value="option2" /> No
+                                                        <label className="form-check-label" htmlFor="radio2"></label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div className="text-center">
+                                <button class="formbold-btn"> Enquire Now </button>
+                            </div>
+
+                        </form>
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+
+
+        </>
+    )
+}
+
+export default HomeLoan
