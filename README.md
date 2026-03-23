@@ -4,6 +4,13 @@ Full-stack online banking sample application with:
 - `bank-portal-verified`: React frontend
 - `bank-project-backend`: Spring Boot microservices backend
 
+## Public Frontend (GitHub Pages)
+
+The frontend is published to:
+- `https://adarshmalayath.github.io/Bank-Website-Project/`
+
+Note: GitHub Pages hosts only static frontend assets. Backend APIs are not hosted on GitHub Pages, so dynamic features still require the backend services.
+
 ## Project Structure
 
 ```text

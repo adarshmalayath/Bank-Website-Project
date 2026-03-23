@@ -1,6 +1,7 @@
 {
   "name": "react-sample-template",
   "version": "0.1.0",
+  "homepage": "https://adarshmalayath.github.io/Bank-Website-Project",
   "private": true,
   "dependencies": {
     "@emailjs/browser": "^3.10.0",

@@ -1,5 +1,5 @@
 import './App.css'
-import { BrowserRouter , Routes , Route } from 'react-router-dom'
+import { HashRouter , Routes , Route } from 'react-router-dom'
 import Layout from '../src/Pages/Layout'
 import HomePage from './Components/HomePage/Home'
 import AdminLogin from './Components/AdminLogin/AdminLogin'
@@ -83,7 +83,7 @@ import ViewOffTransactions from './Components/Dashboard/AdminDashboard/OfflineTr
 function App() {
   return (
     <div>
-        <BrowserRouter>
+        <HashRouter>
             <Routes>
                   <Route path='/' element={<Layout />}>
                       <Route index element={<HomePage />} />
@@ -163,7 +163,7 @@ function App() {
                   <Route path='/view-loan-applications' element={<ViewGoldLoanRequest/>}/>
                   <Route path='/gold-loan-calc' element={<GoldLoanCalculator/>}/>
             </Routes>
-        </BrowserRouter>
+        </HashRouter>
     </div>
   );
 }
